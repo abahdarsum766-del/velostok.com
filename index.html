@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b32">
+  <title>VeloStok | Toko Grosir</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda"><span class="brand-mark">V</span><span>Velo<span class="brand-light">Stok</span><small>TOKO GROSIR</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <nav id="mainNav">
+      <a href="#beranda">Beranda</a><a href="#fitur">Keunggulan</a>
+      <a href="#katalog">Katalog Stok</a><a href="#harga">Layanan</a>
+      <a class="nav-cta" href="#kontak">Hubungi Kami</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-content">
+        <span class="eyebrow">SOLUSI GROSIR LEBIH PRAKTIS</span>
+        <h1>Kelola stok grosir<br><span>tanpa ribet.</span></h1>
+        <p>VeloStok membantu toko grosir memantau katalog, jumlah persediaan, dan barang yang perlu segera direstok.</p>
+        <p class="hero-highlight">Pantau stok, tahu sebelum barang habis.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#katalog">Lihat Katalog <span>→</span></a>
+          <a class="btn btn-outline" id="heroWa" href="#">Chat WhatsApp</a>
+        </div>
+        <div class="hero-note"><span class="live-dot"></span> Sistem pemantauan stok sederhana dan responsif</div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>Ringkasan Persediaan</span><span class="card-icon">▦</span></div>
+        <div class="big-number" id="heroTotal">8</div><div class="muted">Produk dalam katalog</div>
+        <div class="mini-stats">
+          <div><strong id="heroSafe">5</strong><span>Stok aman</span></div>
+          <div><strong class="warning-text" id="heroLow">2</strong><span>Hampir habis</span></div>
+          <div><strong class="danger-text" id="heroEmpty">1</strong><span>Stok habis</span></div>
+        </div>
+        <div class="stock-line"><span></span></div>
+        <small class="muted">Contoh data persediaan VeloStok</small>
+      </div>
+    </section>
+
+    <section class="features section" id="fitur">
+      <div class="section-heading"><span class="eyebrow">KENAPA VELOSTOK?</span><h2>Stok lebih tertata,<br>usaha lebih terjaga.</h2></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">▤</div><h3>Katalog terpusat</h3><p>Lihat nama, kode, kategori, satuan, dan jumlah setiap barang dalam satu halaman.</p></article>
+        <article class="feature"><div class="feature-icon">◷</div><h3>Peringatan otomatis</h3><p>Status AMAN, HAMPIR HABIS, atau HABIS berubah mengikuti jumlah stok.</p></article>
+        <article class="feature"><div class="feature-icon">↗</div><h3>Restok lebih cepat</h3><p>Kirim pesan WhatsApp berisi nama barang dan stok tersisa dengan satu tombol.</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section section" id="katalog">
+      <div class="section-heading catalog-heading">
+        <div><span class="eyebrow">DATA PERSEDIAAN</span><h2>Katalog & stok barang</h2><p class="muted">Ubah jumlah stok untuk mencoba sistem peringatan.</p></div>
+        <button class="btn btn-primary" id="addProductBtn">＋ Tambah Barang</button>
+      </div>
+      <div class="summary-banner" id="summaryBanner" role="status">Memuat ringkasan stok...</div>
+      <div class="toolbar">
+        <label class="search-box">⌕ <input type="search" id="searchInput" placeholder="Cari kode atau nama barang..." aria-label="Cari barang"></label>
+        <select id="categoryFilter" aria-label="Filter kategori"><option value="">Semua kategori</option></select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Kode</th><th>Nama Barang</th><th>Kategori</th><th>Stok</th><th>Satuan</th><th>Stok Min.</th><th>Status</th><th>Aksi</th></tr></thead>
+          <tbody id="productRows"></tbody>
+        </table>
+      </div>
+      <p class="table-footnote">* Data awal adalah contoh. Silakan sesuaikan dengan persediaan toko Anda. Perubahan tersimpan di browser perangkat ini.</p>
+    </section>
+
+    <section class="pricing section" id="harga">
+      <div><span class="eyebrow">LAYANAN VELOSTOK</span><h2>Belanja grosir lebih terorganisir.</h2><p>Gunakan katalog ini sebagai contoh pengelolaan persediaan toko grosir. Untuk informasi produk, pemesanan, atau kerja sama, hubungi tim VeloStok.</p></div>
+      <div class="price-card"><span class="price-label">KONSULTASI & PEMESANAN</span><h3>Hubungi kami</h3><p>Tanyakan ketersediaan barang dan informasi layanan melalui WhatsApp.</p><a class="btn btn-primary" id="priceWa" href="#">Tanya via WhatsApp →</a></div>
+    </section>
+
+    <section class="contact section" id="kontak">
+      <div><span class="eyebrow">ADA YANG INGIN DITANYAKAN?</span><h2>Hubungi VeloStok.</h2><p>Klik tombol di samping untuk memulai percakapan WhatsApp.</p></div>
+      <a class="btn btn-whatsapp" id="contactWa" href="#">☏ Hubungi WhatsApp</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#beranda"><span class="brand-mark">V</span><span>Velo<span class="brand-light">Stok</span><small>TOKO GROSIR</small></span></a><span>© <span id="year"></span> VeloStok. Kelola stok dengan lebih mudah.</span></footer>
+
+  <dialog id="productDialog">
+    <form id="productForm" method="dialog">
+      <div class="dialog-heading"><div><span class="eyebrow">KATALOG BARANG</span><h3 id="dialogTitle">Tambah Barang</h3></div><button type="button" class="close-btn" id="closeDialog" aria-label="Tutup">×</button></div>
+      <input type="hidden" id="editId">
+      <label>Kode barang<input id="productCode" required maxlength="20" placeholder="BRG-009"></label>
+      <label>Nama barang<input id="productName" required maxlength="60" placeholder="Nama barang"></label>
+      <label>Kategori<input id="productCategory" required maxlength="35" placeholder="Contoh: Sembako"></label>
+      <div class="form-grid"><label>Stok saat ini<input id="productStock" type="number" min="0" required value="0"></label><label>Satuan<input id="productUnit" required maxlength="15" placeholder="pcs / kg / dus"></label></div>
+      <label>Stok minimum<input id="productMin" type="number" min="0" required value="5"></label>
+      <div class="dialog-actions"><button type="button" class="btn btn-outline dark-outline" id="cancelDialog">Batal</button><button type="submit" class="btn btn-primary">Simpan Barang</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
