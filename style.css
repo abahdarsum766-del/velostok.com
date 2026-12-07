@@ -5,10 +5,12 @@
 @media(max-width:480px){h1{font-size:43px}.hero{padding-top:52px}.hero-actions .btn{width:100%}.hero-card{padding:22px}.mini-stats{gap:6px}.mini-stats div{padding:10px 7px}.mini-stats span{font-size:10px}.toolbar{flex-direction:column}.toolbar select{height:44px}.section{padding-top:55px;padding-bottom:55px}.form-grid{grid-template-columns:1fr}.dialog-actions .btn{flex:1}}
 
 
+
 .price-amount {
   font-size: 36px;
   font-weight: 700;
-  color: #123b32;
+  color: #ffffff;
   margin: 15px 0;
 }
+
 
